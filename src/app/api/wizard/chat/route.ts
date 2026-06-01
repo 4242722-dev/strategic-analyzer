@@ -2,7 +2,7 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!);
 
-const MIN_EXCHANGES = 10;
+const MIN_EXCHANGES = 5;
 
 const REJECTION_MESSAGE =
   "이 툴은 전략적 의사결정 분석 전용입니다. 현재 케이스 분석과 관련된 질문만 답변 가능합니다.";
